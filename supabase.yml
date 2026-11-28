@@ -5150,7 +5150,7 @@ paths:
       x-fga-permissions:
         - - analytics_logs_read
       x-oauth-scope: analytics:read
-  /v1/projects/{ref}/cli/login-role:
+  /v1/projects/{ref}/cli/login/-role:
     post:
       operationId: v1-create-login-role
       parameters:
@@ -8302,7 +8302,7 @@ components:
           description: HTTP endpoint to receive branch status updates.
       example:
         branch_name: preview-login-page
-        git_branch: feature/login-page
+        git_branch: feature/login/-page
         persistent: true
         request_review: true
         notify_url: https://example.com/webhooks/branches
@@ -9554,7 +9554,7 @@ components:
         - branch_name
       example:
         branch_name: preview-login-page
-        git_branch: feature/login-page
+        git_branch: feature/login/-page
         persistent: true
         with_data: false
         notify_url: https://example.com/webhooks/branches
@@ -12762,8 +12762,8 @@ components:
           type: string
         custom_jwks: {}
       example:
-        oidc_issuer_url: https://login.acme.com
-        jwks_url: https://login.acme.com/.well-known/jwks.json
+        oidc_issuer_url: https://login/.acme.com
+        jwks_url: https://login/.acme.com/.well-known/jwks.json
     ThirdPartyAuth:
       type: object
       properties:
