@@ -1,7 +1,7 @@
 /*
  * FFmpegLab Login Embed — no dependencies
  *
- * Expected HTML: /login-form-embed.html
+ * Expected HTML: /login/-form-embed.html
  *
  * Features:
  * - configurable JSON or form-encoded submission
